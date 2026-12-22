@@ -1,0 +1,130 @@
+{
+  "name": "VG Digital - Gestión de errores",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "b4eb2c34-a837-4b8b-98ae-a20eb88d90c0",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1hnTuT01EEgYRU5ILD_Wy3az8rIARHvewm_DKjzr7DQQ",
+          "mode": "list",
+          "cachedResultName": "VG Digital – Registro de consultas",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1hnTuT01EEgYRU5ILD_Wy3az8rIARHvewm_DKjzr7DQQ/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 209389519,
+          "mode": "list",
+          "cachedResultName": "Incidentes",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1hnTuT01EEgYRU5ILD_Wy3az8rIARHvewm_DKjzr7DQQ/edit#gid=209389519"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Fecha": "={{ new Date(Number($json.execution.error.timestamp)).toISOString() }}",
+            "Execution_id": "={{ $json.execution.id }}",
+            "Workflow": "={{ $json.workflow.name }}",
+            "Error_message": "={{ $json.execution.error.message }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Fecha",
+              "displayName": "Fecha",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Execution_id",
+              "displayName": "Execution_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Workflow",
+              "displayName": "Workflow",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Error_message",
+              "displayName": "Error_message",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        224,
+        0
+      ],
+      "id": "14ba2815-1630-4859-9f31-d57ef1002718",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "KeW21fPsowNc5qJ1",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "versionId": "ade95e51-54ea-4077-bdcc-4660ccaa960c",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "2e23aef45dbcce2c17477661ee3657c5452f8eb1dcc1f4c5bb41b8dae2ff9fff"
+  },
+  "nodeGroups": [],
+  "id": "kGL6Uf0s0OGPvn7X",
+  "tags": []
+}
