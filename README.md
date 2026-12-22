@@ -213,16 +213,7 @@ Se identifican las siguientes oportunidades de mejora:
 - Incorporar métricas reales de ahorro de tiempo y costos para validar el ROI estimado.
 - Evaluar mecanismos adicionales de monitoreo y notificación de incidentes.
 
-## 9. Archivos del repositorio
-
-El repositorio incluye los workflows exportados de n8n, el System Prompt del agente principal y las evidencias del desarrollo y las pruebas.
-
-- `VG Digital - Gestión inteligente de consultas.json`
-- `VG Digital - Gestión de errores.json`
-- `VG Digital - Pipeline RAG.json`
-- `Capturas/`
-
-## 10. Conclusión
+## 9. Conclusión
 
 El proyecto demuestra la aplicación de inteligencia artificial y automatización para optimizar la primera instancia de atención de consultas de VG Digital.
 
@@ -232,7 +223,7 @@ La solución incorpora mecanismos de control de errores, respuestas alternativas
 
 El resultado es un prototipo funcional que permite explorar cómo la automatización inteligente puede reducir tareas manuales, mejorar la organización de consultas y facilitar el seguimiento de potenciales clientes.
 
-## 11. System Prompt completo del AI Agent
+## 10. System Prompt completo del AI Agent
 
 ```text
 # ROL
@@ -360,7 +351,7 @@ No confirmes que una consulta fue derivada, registrada o resuelta si el workflow
 - Mantené la estructura JSON definida por el Output Parser.
 ```
 
-## 12. Evidencias del proyecto
+## 11. Evidencias del proyecto
 
 ### Canvas del workflow principal
 
