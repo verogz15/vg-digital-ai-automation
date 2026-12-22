@@ -370,3 +370,11 @@ No confirmes que una consulta fue derivada, registrada o resuelta si el workflow
 ### Ejecución de prueba exitosa
 
 ![Ejecución exitosa del workflow](Capturas/ejecucion-exitosa.png)
+
+### Ejecución de error controlado
+
+Se simuló una falla mediante el campo `simular_error: true`.
+El nodo Stop and Error generó el fallo esperado y permitió verificar
+el mecanismo de gestión de errores configurado en el workflow.
+
+![Ejecución de error controlado](Capturas/ejecucion-error-controlado.png)
