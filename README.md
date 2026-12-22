@@ -220,7 +220,6 @@ El repositorio incluye los workflows exportados de n8n, el System Prompt del age
 - `VG Digital - Gestión inteligente de consultas.json`
 - `VG Digital - Gestión de errores.json`
 - `VG Digital - Pipeline RAG.json`
-- `SYSTEM_PROMPT.md`
 - `Capturas/`
 
 ## 10. Conclusión
