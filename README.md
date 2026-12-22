@@ -221,7 +221,7 @@ El repositorio incluye los workflows exportados de n8n, el System Prompt del age
 - `VG Digital - Gestión de errores.json`
 - `VG Digital - Pipeline RAG.json`
 - `SYSTEM_PROMPT.md`
-- `capturas/`
+- `Capturas/`
 
 ## 10. Conclusión
 
@@ -360,3 +360,13 @@ No confirmes que una consulta fue derivada, registrada o resuelta si el workflow
 - No inventes datos personales ni información que no haya sido proporcionada.
 - Mantené la estructura JSON definida por el Output Parser.
 ```
+
+## 12. Evidencias del proyecto
+
+### Canvas del workflow principal
+
+![Canvas del workflow principal](Capturas/workflow-principal.png)
+
+### Ejecución de prueba exitosa
+
+![Ejecución exitosa del workflow](Capturas/ejecucion-exitosa.png)
